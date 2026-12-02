@@ -1,0 +1,8 @@
+assets/ph/
+episodes/*
+!episodes/.gitkeep
+check/*
+!check/.gitkeep
+tools/blender/*
+!tools/blender/PUT-BLENDER-HERE.txt
+__pycache__/

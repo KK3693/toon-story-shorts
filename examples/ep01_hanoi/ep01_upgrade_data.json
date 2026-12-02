@@ -1,0 +1,2008 @@
+{
+"props": [
+{
+"id": "antique_ceramic_vase_01",
+"name": "antique_ceramic_vase_01_i",
+"loc": [
+798.4,
+2.5,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "Barrel_01",
+"name": "Barrel_01_i",
+"loc": [
+-29.7,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+1.943
+],
+"scale": [
+0.9,
+0.9,
+0.9
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "Barrel_01",
+"name": "Barrel_01_i.001",
+"loc": [
+6.3,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+2.1941
+],
+"scale": [
+0.9,
+0.9,
+0.9
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "Barrel_01",
+"name": "Barrel_01_i.002",
+"loc": [
+-5.7,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.7428
+],
+"scale": [
+0.9,
+0.9,
+0.9
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "Barrel_01",
+"name": "Barrel_01_i.003",
+"loc": [
+30.3,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+2.3801
+],
+"scale": [
+0.9,
+0.9,
+0.9
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "Barrel_01",
+"name": "Barrel_01_i.004",
+"loc": [
+-497.8,
+1.4,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "Barrel_02",
+"name": "Barrel_02_i",
+"loc": [
+409.0,
+1.6,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.3
+],
+"scale": [
+0.8,
+0.8,
+0.8
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "binder_notebook",
+"name": "binder_notebook_i",
+"loc": [
+1201.0,
+0.15,
+0.98
+],
+"rot": [
+0.0,
+0.0,
+0.6
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "book_encyclopedia_set_01",
+"name": "book_encyclopedia_set_01_i",
+"loc": [
+1198.95,
+-0.25,
+0.98
+],
+"rot": [
+0.0,
+0.0,
+0.2
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i",
+"loc": [
+-12.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.6509
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.001",
+"loc": [
+-11.5,
+-10.3,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0724
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.002",
+"loc": [
+24.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.5074
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.003",
+"loc": [
+24.5,
+-10.3,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0375
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.004",
+"loc": [
+-24.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0907
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.005",
+"loc": [
+-23.5,
+10.3,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.4245
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.006",
+"loc": [
+12.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.6274
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.007",
+"loc": [
+12.5,
+10.3,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.9477
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.008",
+"loc": [
+-502.8,
+-0.2,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.3
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "cement_bag",
+"name": "cement_bag_i.009",
+"loc": [
+-502.3,
+-0.4,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+1.2
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CheeseBox_01",
+"name": "CheeseBox_01_i",
+"loc": [
+-18.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.1508
+],
+"scale": [
+1.6,
+1.6,
+1.6
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CheeseBox_01",
+"name": "CheeseBox_01_i.001",
+"loc": [
+18.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.058
+],
+"scale": [
+1.6,
+1.6,
+1.6
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CheeseBox_01",
+"name": "CheeseBox_01_i.002",
+"loc": [
+-30.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0699
+],
+"scale": [
+1.6,
+1.6,
+1.6
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CheeseBox_01",
+"name": "CheeseBox_01_i.003",
+"loc": [
+6.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.2232
+],
+"scale": [
+1.6,
+1.6,
+1.6
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "chinese_armchair",
+"name": "chinese_armchair_i",
+"loc": [
+1197.9,
+2.5,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.5
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i",
+"loc": [
+-22.0,
+-7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.001",
+"loc": [
+-4.0,
+-7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.002",
+"loc": [
+14.0,
+-7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.003",
+"loc": [
+30.0,
+-7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.004",
+"loc": [
+-22.0,
+7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+-1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.005",
+"loc": [
+-4.0,
+7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+-1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.006",
+"loc": [
+14.0,
+7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+-1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "CoffeeCart_01",
+"name": "CoffeeCart_01_i.007",
+"loc": [
+30.0,
+7.6,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+-1.5708
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "GothicCabinet_01",
+"name": "GothicCabinet_01_i",
+"loc": [
+1202.7,
+3.55,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "mantel_clock_01",
+"name": "mantel_clock_01_i",
+"loc": [
+1201.3,
+-0.3,
+0.98
+],
+"rot": [
+0.0,
+0.0,
+-0.3
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i",
+"loc": [
+396.0,
+2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.001",
+"loc": [
+398.0,
+-2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.002",
+"loc": [
+400.0,
+2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.003",
+"loc": [
+402.0,
+-2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.004",
+"loc": [
+404.0,
+2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.005",
+"loc": [
+406.0,
+-2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.006",
+"loc": [
+408.0,
+2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.007",
+"loc": [
+410.0,
+-2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.008",
+"loc": [
+412.0,
+2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "modular_industrial_pipes_01",
+"name": "modular_industrial_pipes_01_i.009",
+"loc": [
+414.0,
+-2.05,
+1.7
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "old_military_crate",
+"name": "old_military_crate_i",
+"loc": [
+404.2,
+-1.6,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.5
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "painted_wooden_bench",
+"name": "painted_wooden_bench_i",
+"loc": [
+-24.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "painted_wooden_bench",
+"name": "painted_wooden_bench_i.001",
+"loc": [
+12.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "painted_wooden_bench",
+"name": "painted_wooden_bench_i.002",
+"loc": [
+-36.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "painted_wooden_bench",
+"name": "painted_wooden_bench_i.003",
+"loc": [
+0.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "painted_wooden_bench",
+"name": "painted_wooden_bench_i.004",
+"loc": [
+36.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "planter_box_01",
+"name": "planter_box_01_i",
+"loc": [
+-36.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "planter_box_01",
+"name": "planter_box_01_i.001",
+"loc": [
+0.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "planter_box_01",
+"name": "planter_box_01_i.002",
+"loc": [
+36.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "planter_box_01",
+"name": "planter_box_01_i.003",
+"loc": [
+-12.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "planter_box_01",
+"name": "planter_box_01_i.004",
+"loc": [
+24.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.1416
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "planter_box_02",
+"name": "planter_box_02_i",
+"loc": [
+1204.2,
+3.3,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "shrub_01",
+"name": "shrub_01_i",
+"loc": [
+-6.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.2153
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "shrub_01",
+"name": "shrub_01_i.001",
+"loc": [
+30.0,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+2.6019
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "shrub_01",
+"name": "shrub_01_i.002",
+"loc": [
+-18.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+4.9611
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "shrub_01",
+"name": "shrub_01_i.003",
+"loc": [
+18.0,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+3.4626
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "shrub_02",
+"name": "shrub_02_i",
+"loc": [
+802.5,
+2.5,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+0.7,
+0.7,
+0.7
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_01",
+"name": "wicker_basket_01_i",
+"loc": [
+-17.3,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_01",
+"name": "wicker_basket_01_i.001",
+"loc": [
+18.7,
+-10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_01",
+"name": "wicker_basket_01_i.002",
+"loc": [
+-29.3,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_01",
+"name": "wicker_basket_01_i.003",
+"loc": [
+6.7,
+10.2,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_01",
+"name": "wicker_basket_01_i.004",
+"loc": [
+-497.6,
+-0.6,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_02",
+"name": "wicker_basket_02_i",
+"loc": [
+801.9,
+2.3,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.4
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wicker_basket_02",
+"name": "wicker_basket_02_i.001",
+"loc": [
+-497.1,
+-1.2,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+1.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bookshelf_worn",
+"name": "wooden_bookshelf_worn_i",
+"loc": [
+1196.2,
+3.55,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_broom",
+"name": "wooden_broom_i",
+"loc": [
+-501.8,
+1.8,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.5
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bucket_01",
+"name": "wooden_bucket_01_i",
+"loc": [
+-30.5,
+-10.4,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bucket_01",
+"name": "wooden_bucket_01_i.001",
+"loc": [
+5.5,
+-10.4,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bucket_01",
+"name": "wooden_bucket_01_i.002",
+"loc": [
+-6.5,
+10.4,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bucket_01",
+"name": "wooden_bucket_01_i.003",
+"loc": [
+29.5,
+10.4,
+0.2
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bucket_01",
+"name": "wooden_bucket_01_i.004",
+"loc": [
+-502.4,
+-1.8,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_bucket_02",
+"name": "wooden_bucket_02_i",
+"loc": [
+407.6,
+1.7,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "wooden_ladder",
+"name": "wooden_ladder_i",
+"loc": [
+-496.8,
+1.6,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+},
+{
+"id": "WoodenChair_01",
+"name": "WoodenChair_01_i",
+"loc": [
+1201.7,
+-1.4,
+0.0
+],
+"rot": [
+0.0,
+0.0,
+2.5133
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"col": "Set",
+"parent": null
+}
+],
+"sky": {
+"1": "day",
+"305": "day",
+"402": "day",
+"482": "day",
+"535": "day",
+"692": "day",
+"827": "day",
+"970": "day",
+"1278": "day",
+"1397": "day",
+"1510": "golden",
+"1607": "night",
+"1749": "golden",
+"1837": "dusk",
+"1895": "day"
+},
+"strength": {
+"1": 0.96,
+"305": 1.0,
+"402": 0.96,
+"482": 0.8,
+"535": 0.96,
+"692": 0.96,
+"827": 0.96,
+"970": 0.96,
+"1278": 0.7,
+"1397": 1.0,
+"1510": 0.6,
+"1607": 1.0,
+"1749": 1.2,
+"1837": 1.32,
+"1895": 1.008
+},
+"fixes": [
+{
+"name": "benji_foot-1"
+},
+{
+"name": "benji_foot1"
+},
+{
+"name": "benji_hand-1"
+},
+{
+"name": "benji_hand1"
+},
+{
+"name": "benji_hips"
+},
+{
+"name": "benji_neck"
+},
+{
+"name": "benji_root"
+},
+{
+"loc": [
+3.4,
+-3.3,
+1.7
+],
+"rot": [
+1.34564,
+0.0,
+0.25732
+],
+"name": "Cam_aerial"
+},
+{
+"loc": [
+800.284,
+0.702,
+1.0376
+],
+"name": "Cam_bath"
+},
+{
+"loc": [
+802.48999,
+-3.595,
+1.675
+],
+"name": "Cam_bathB"
+},
+{
+"loc": [
+1200.35205,
+-1.616,
+1.452
+],
+"rot": [
+1.44739,
+0.0,
+0.12439
+],
+"name": "Cam_count"
+},
+{
+"loc": [
+-14.48,
+-1.152,
+2.568
+],
+"name": "Cam_dread"
+},
+{
+"loc": [
+1599.64001,
+-3.6,
+1.13
+],
+"name": "Cam_eggs"
+},
+{
+"loc": [
+-501.45999,
+-0.135,
+1.0625
+],
+"name": "Cam_farmsB"
+},
+{
+"loc": [
+3.45,
+-2.75,
+0.82
+],
+"rot": [
+1.48312,
+-0.0,
+0.25777
+],
+"name": "Cam_hook"
+},
+{
+"loc": [
+3.38,
+-3.19,
+0.5
+],
+"rot": [
+1.36726,
+-0.0,
+0.432
+],
+"name": "Cam_hookB"
+},
+{
+"loc": [
+1198.93994,
+0.358,
+1.914
+],
+"rot": [
+1.58105,
+-0.0,
+-0.10276
+],
+"name": "Cam_june"
+},
+{
+"loc": [
+1203.15503,
+-5.825,
+1.9775
+],
+"name": "Cam_juneB"
+},
+{
+"loc": [
+1599.21204,
+-1.752,
+0.544
+],
+"rot": [
+1.45012,
+0.0,
+-0.24495
+],
+"name": "Cam_reveal"
+},
+{
+"loc": [
+1600.84998,
+-4.6,
+1.0
+],
+"rot": [
+1.50436,
+0.0,
+0.22768
+],
+"name": "Cam_revealB"
+},
+{
+"loc": [
+-2.364,
+6.94,
+1.672
+],
+"name": "Cam_rules"
+},
+{
+"loc": [
+4.25,
+-0.815,
+2.55
+],
+"name": "Cam_rulesB"
+},
+{
+"loc": [
+406.33801,
+-0.494,
+1.266
+],
+"name": "Cam_snip"
+},
+{
+"loc": [
+408.42001,
+-1.1975,
+0.52
+],
+"name": "Cam_snipB"
+},
+{
+"loc": [
+1200.30396,
+-2.696,
+1.56
+],
+"rot": [
+1.45653,
+-0.0,
+0.16135
+],
+"name": "Cam_tail"
+},
+{
+"loc": [
+1199.89246,
+-3.265,
+1.7575
+],
+"rot": [
+1.34429,
+0.0,
+-0.23257
+],
+"name": "Cam_tailB"
+},
+{
+"loc": [
+397.73999,
+-0.5425,
+1.145
+],
+"name": "Cam_tunnel"
+},
+{
+"loc": [
+1201.21497,
+-7.005,
+1.9725
+],
+"name": "Cam_up"
+},
+{
+"hide_render": true,
+"name": "Clouds"
+},
+{
+"name": "coin0"
+},
+{
+"loc": [
+1600.26648,
+-0.45,
+0.9
+],
+"scale": [
+1.5,
+1.5,
+1.5
+],
+"name": "coin4"
+},
+{
+"loc": [
+1600.4187,
+-0.45,
+1.08333
+],
+"scale": [
+1.5,
+1.5,
+1.5
+],
+"name": "coin5"
+},
+{
+"loc": [
+1600.23474,
+-0.45,
+1.26667
+],
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"name": "coin6"
+},
+{
+"loc": [
+1600.30005,
+-0.65,
+0.78
+],
+"name": "lblAlive"
+},
+{
+"loc": [
+1599.62,
+-0.65,
+0.7
+],
+"name": "lblDead"
+},
+{
+"name": "ratRun"
+}
+],
+"crown": {
+"parent": "benji_neck",
+"parent_type": "OBJECT",
+"parent_bone": "",
+"loc": [
+0.0,
+0.0,
+0.3772
+],
+"rot": [
+0.0,
+0.0,
+0.0
+],
+"scale": [
+1.0,
+1.0,
+0.42
+],
+"verts": 482,
+"mats": [
+"benji_acc",
+"Ink"
+],
+"hide_render": false,
+"dims": [
+0.5047,
+0.5047,
+0.212
+]
+}
+}
