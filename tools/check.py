@@ -18,11 +18,19 @@ import json, os, shutil, sys, tempfile
 import bpy
 import numpy as np
 
-# Blender prints render progress straight to the console; send that to nowhere and keep only our lines.
-_OUT = os.fdopen(os.dup(1), 'w', buffering=1, encoding='utf-8', errors='replace')
-_NULL = os.open(os.devnull, os.O_WRONLY)
-os.dup2(_NULL, 1)
-sys.stdout = _OUT
+class _Tee:
+    """Print to the console and, with --report FILE, to that file too (CHECK.bat shows the file at the end)."""
+    def __init__(self, *streams): self.streams = streams
+    def write(self, t):
+        for st in self.streams: st.write(t); st.flush()
+    def flush(self):
+        for st in self.streams: st.flush()
+
+
+if '--report' in sys.argv:
+    _k = sys.argv.index('--report')
+    sys.stdout = _Tee(sys.stdout, open(sys.argv[_k + 1], 'w', encoding='utf-8'))
+    del sys.argv[_k:_k + 2]
 
 TARGETS = {
     'length_s':   (55, 67,    'length (s)'),
