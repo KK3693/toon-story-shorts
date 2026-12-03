@@ -23,12 +23,16 @@ it matches. Not affiliated with Ricks Clips; it copies the craft, never the cont
 3. **Extract it.** Right-click the zip → **Extract All** → choose your Desktop.
 4. **Get Blender 4.5 LTS.** Open [blender.org/download/lts/4-5](https://www.blender.org/download/lts/4-5/) →
    **Windows – Portable (.zip)**. Unblock it the same way, then **Extract All** into the `tools\blender` folder
-   inside the extracted folder.
+   inside the extracted folder. If Windows Security says *"Part of this app has been blocked"*, Smart App
+   Control is blocking a brand-new build: get the previous one (`blender-4.5.16-windows-x64.zip` from
+   [download.blender.org/release/Blender4.5](https://download.blender.org/release/Blender4.5/)) and extract
+   that instead. The `.bat` files tell you if this happens.
 5. **Get the free assets.** Double-click **`1-GET-ASSETS.bat`** (about 175 MB from Poly Haven, CC0).
 6. **Run the doctor.** Double-click **`2-DOCTOR.bat`**. Every line should say PASS, ending with
    `ALL 8 CHECKS PASSED`. Any FAIL line tells you the fix.
 7. **Add the skill to Claude.** In Claude: **Customize → Skills → + → Create skill → Upload a skill** → choose
    **`toon-story-shorts.zip`** from this folder. (Code execution must be on: Settings → Capabilities.)
+   Or simply attach `toon-story-shorts.zip` to a new chat.
 8. **Connect the folder.** In the Claude desktop app, start a chat → **+** → **Add folder** → choose this folder.
    Type: `Set up the toon story shorts skill from this folder.`
 
